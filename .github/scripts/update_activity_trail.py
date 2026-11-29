@@ -79,7 +79,7 @@ bar_markup = "".join(bars)
 label_markup = "".join(labels)
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
 <title id="title">Vaibhav's hopping GitHub activity trail</title>
-<desc id="desc">A pixel bunny hops across monthly contribution bars in a green and white theme. {total} contributions are shown from the last 12 months, through {updated}.</desc>
+<desc id="desc">A pixel bunny hops across monthly contribution bars in green light and dark themes. {total} contributions are shown from the last 12 months, through {updated}.</desc>
 <rect x="1" y="1" width="1098" height="358" rx="14" fill="#fff" stroke="#d0d7de"/>
 <text x="26" y="34" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">~/ RANDOM HOP CONTRIBUTIONS</text>
 <text x="1074" y="34" text-anchor="end" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing=".8">UPDATED {updated}</text>
@@ -100,6 +100,32 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{heigh
 <text x="1072" y="338" text-anchor="end" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700" letter-spacing=".6">CONTRIBUTIONS · LAST 12 MONTHS</text>
 </svg>'''
 
+dark_svg = svg.replace('fill="#fff" stroke="#d0d7de"', 'fill="#0d1117" stroke="#30363d"', 1)
+dark_svg = dark_svg.replace('fill="#57606a"', 'fill="#8b949e"')
+dark_svg = dark_svg.replace('stroke="#aeb8c1"', 'stroke="#484f58"')
+
 ET.fromstring(svg)
+ET.fromstring(dark_svg)
 Path("assets/activity-trail.svg").write_text(svg, encoding="utf-8")
+Path("assets/activity-trail-dark.svg").write_text(dark_svg, encoding="utf-8")
+
+light_graph = Path("assets/activity-graph.svg").read_text(encoding="utf-8")
+dark_graph = light_graph
+for light_color, dark_color in [
+    ("#ffffff", "#1a1b26"),
+    ("#e1e4e8", "#24283b"),
+    ("#0969da", "#7aa2f7"),
+    ("#f6f8fa", "#24283b"),
+    ("#d0d7de", "#24283b"),
+    ("#57606a", "#9aa5ce"),
+    ("#eaecef", "#24283b"),
+    ("#6e7781", "#565f89"),
+    ("#218bff", "#7aa2f7"),
+]:
+    dark_graph = dark_graph.replace(light_color, dark_color)
+dark_graph = "\n".join(line.rstrip() for line in dark_graph.splitlines()) + "\n"
+ET.fromstring(light_graph)
+ET.fromstring(dark_graph)
+Path("assets/activity-graph-dark.svg").write_text(dark_graph, encoding="utf-8")
+
 print(f"Updated activity trail through {updated} ({total} contributions).")

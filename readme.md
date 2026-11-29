@@ -47,7 +47,11 @@ const vaibhavTevatia = {
 <h2 align="center"><code>~/</code> skill radar</h2>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/skill-radar.svg" width="100%" alt="Skill radar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skill-radar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/skill-radar.svg">
+  <img src="assets/skill-radar.svg" width="100%" alt="Skill radar" />
+</picture>
 </p>
 
 ---
@@ -55,8 +59,16 @@ const vaibhavTevatia = {
 <h2 align="center"><code>~/</code> github stats</h2>
 
 <p align="center">
-<img src="assets/github-stats.svg" height="170" alt="GitHub stats" />
-<img src="assets/top-langs.svg" height="170" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-stats.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vaibhavtevatia7946&amp;show_icons=true&amp;theme=default&amp;hide_border=true">
+  <img src="assets/github-stats.svg" height="170" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/top-langs.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavtevatia7946&amp;layout=compact&amp;theme=default&amp;hide_border=true">
+  <img src="assets/top-langs.svg" height="170" alt="Top languages" />
+</picture>
 </p>
 
 <p align="center">
@@ -68,11 +80,19 @@ const vaibhavTevatia = {
 <h2 align="center"><code>~/</code> contribution calendar</h2>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg">
+  <img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar" />
+</picture>
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/github-snake.svg" width="100%" alt="Snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg">
+  <img src="assets/github-snake.svg" width="100%" alt="Snake animation" />
+</picture>
 </p>
 
 ---
@@ -81,7 +101,11 @@ const vaibhavTevatia = {
 
 <p align="center">
   <a href="https://github.com/vaibhavtevatia7946">
-    <img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/activity-graph.svg" width="100%" alt="Contribution Activity Graph" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/activity-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/activity-graph.svg">
+      <img src="assets/activity-graph.svg" width="100%" alt="Contribution Activity Graph" />
+    </picture>
   </a>
 </p>
 
@@ -90,7 +114,11 @@ const vaibhavTevatia = {
 <h2 align="center"><code>~/</code> activity trail</h2>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/activity-trail.svg?v=9f10425" width="100%" alt="GitHub contribution activity trail" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-trail-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-trail.svg">
+  <img src="assets/activity-trail.svg" width="100%" alt="GitHub contribution activity trail" />
+</picture>
 </p>
 
 ---
