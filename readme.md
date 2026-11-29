@@ -60,13 +60,13 @@ const vaibhavTevatia = {
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-stats.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vaibhavtevatia7946&amp;show_icons=true&amp;theme=default&amp;hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vaibhavtevatia7946&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-stats.svg">
   <img src="assets/github-stats.svg" height="170" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/top-langs.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavtevatia7946&amp;layout=compact&amp;theme=default&amp;hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavtevatia7946&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="assets/top-langs.svg">
   <img src="assets/top-langs.svg" height="170" alt="Top languages" />
 </picture>
 </p>
