@@ -65,9 +65,9 @@ const vaibhavTevatia = {
   <img src="assets/github-stats.svg" height="170" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavtevatia7946&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="assets/top-langs.svg">
-  <img src="assets/top-langs.svg" height="170" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/top-langs.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/top-langs.svg?v=1">
+  <img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/top-langs.svg?v=1" height="170" alt="Top languages" />
 </picture>
 </p>
 
