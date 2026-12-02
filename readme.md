@@ -60,7 +60,7 @@ const vaibhavTevatia = {
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vaibhavtevatia7946&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/github-stats.svg/api?username=vaibhavtevatia7946&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true">
   <source media="(prefers-color-scheme: light)" srcset="assets/github-stats.svg">
   <img src="assets/github-stats.svg" height="170" alt="GitHub stats" />
 </picture>
