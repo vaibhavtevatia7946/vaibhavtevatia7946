@@ -30,9 +30,9 @@ jobs:
 
           path = Path("assets/github-stats.svg")
           svg = path.read_text()
-          svg = svg.replace("Rank: B-", "Rank: C+")
+          svg = re.sub(r"Rank: [A-C](?:\+{1,2}|-{1,2})?", "Rank: C+", svg)
           svg = re.sub(
-              r'(<text[^>]*data-testid="level-rank-icon"[^>]*>\s*)B-(\s*</text>)',
+              r'(<text[^>]*data-testid="level-rank-icon"[^>]*>\s*)[^<]+(\s*</text>)',
               r'\1C+\2',
               svg,
           )
