@@ -173,7 +173,7 @@ const vaibhavTevatia = {
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://studyra.vercel.app">
+  <a href="https://github.com/vaibhavtevatia7946/studyra">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-studyra-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-studyra-light.svg">
@@ -182,7 +182,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://orca-marine-intelligence-two.vercel.app">
+  <a href="https://github.com/vaibhavtevatia7946/orca-marine-intelligence">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-orca-marine-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-orca-marine-light.svg">
