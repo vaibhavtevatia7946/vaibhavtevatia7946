@@ -142,7 +142,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/omni-converter/blob/main/README.md">
+  <a href="https://github.com/vaibhavtevatia7946/omni-converter">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-omni-converter-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-omni-converter-light.svg">
@@ -153,7 +153,7 @@ const vaibhavTevatia = {
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/tripnest/blob/main/README.md">
+  <a href="https://github.com/vaibhavtevatia7946/tripnest">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-tripnest-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-tripnest-light.svg">
@@ -162,7 +162,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/afterglow-streaming-ui/blob/main/README.md">
+  <a href="https://github.com/vaibhavtevatia7946/afterglow-streaming-ui">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-afterglow-streaming-ui-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-afterglow-streaming-ui-light.svg">
@@ -173,7 +173,7 @@ const vaibhavTevatia = {
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/studyra/blob/main/README.md">
+  <a href="https://github.com/vaibhavtevatia7946/studyra">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-studyra-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-studyra-light.svg">
@@ -182,7 +182,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/orca-marine-intelligence/blob/main/README.md">
+  <a href="https://github.com/vaibhavtevatia7946/orca-marine-intelligence">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-orca-marine-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-orca-marine-light.svg">
