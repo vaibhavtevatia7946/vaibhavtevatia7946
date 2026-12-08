@@ -171,6 +171,26 @@ const vaibhavTevatia = {
   </a>
 </td>
 </tr>
+<tr>
+<td width="50%">
+  <a href="https://studyra.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-studyra-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-studyra-light.svg">
+      <img src="assets/card-studyra-dark.svg" width="420" alt="studyra">
+    </picture>
+  </a>
+</td>
+<td width="50%">
+  <a href="https://orca-marine-intelligence-two.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-orca-marine-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-orca-marine-light.svg">
+      <img src="assets/card-orca-marine-dark.svg" width="420" alt="orca-marine-intelligence">
+    </picture>
+  </a>
+</td>
+</tr>
 </table>
 
 <sub>
