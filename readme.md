@@ -201,7 +201,8 @@ const vaibhavTevatia = {
 | **[omni-converter](https://github.com/vaibhavtevatia7946/omni-converter)** | [omni-converter-web.vercel.app ↗](https://omni-converter-web.vercel.app) | `Python` `FastAPI` `PWA` |
 | **[tripnest](https://github.com/vaibhavtevatia7946/tripnest)** | [tripnest-redesign.vercel.app ↗](https://tripnest-redesign.vercel.app/) | `HTML5` `CSS3` `JavaScript` |
 | **[afterglow](https://github.com/vaibhavtevatia7946/afterglow-streaming-ui)** | [afterglow-streaming-ui.app ↗](https://vaibhavtevatia7946.github.io/afterglow-streaming-ui/) | `JavaScript` `CSS3` `UI/UX` |
-
+| **[studyra](https://github.com/vaibhavtevatia7946/studyra)** | [studyra.vercel.app ↗](https://studyra.vercel.app/) | `TypeScript` |
+| **[orca-marine-intelligence](https://github.com/vaibhavtevatia7946/orca-marine-intelligence)** | [orca-marine-intelligence-two.vercel.app ↗](https://orca-marine-intelligence-two.vercel.app/) | `Python` |
 </sub>
 
 </div>
