@@ -142,7 +142,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/omni-converter">
+  <a href="https://omni-converter-web.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-omni-converter-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-omni-converter-light.svg">
@@ -153,7 +153,7 @@ const vaibhavTevatia = {
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/tripnest">
+  <a href="https://tripnest-redesign.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-tripnest-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-tripnest-light.svg">
@@ -162,7 +162,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/afterglow-streaming-ui">
+  <a href="https://vaibhavtevatia7946.github.io/afterglow-streaming-ui/">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-afterglow-streaming-ui-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-afterglow-streaming-ui-light.svg">
@@ -173,7 +173,7 @@ const vaibhavTevatia = {
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/studyra">
+  <a href="https://studyra.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-studyra-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-studyra-light.svg">
@@ -182,7 +182,7 @@ const vaibhavTevatia = {
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/vaibhavtevatia7946/orca-marine-intelligence">
+  <a href="https://orca-marine-intelligence-two.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-orca-marine-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-orca-marine-light.svg">
