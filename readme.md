@@ -140,55 +140,73 @@ const vaibhavTevatia = {
       <img src="assets/card-vaibhav-portfolio-dark.svg" width="420" alt="vaibhav-portfolio">
     </picture>
   </a>
+  <p align="right">
+    <a href="https://vaibhav-portfolio-rho.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-1f6feb?style=flat" alt="Open live demo" /></a>
+  </p>
 </td>
 <td width="50%">
-  <a href="https://omni-converter-web.vercel.app/">
+  <a href="https://github.com/vaibhavtevatia7946/omni-converter/blob/main/README.md">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-omni-converter-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-omni-converter-light.svg">
       <img src="assets/card-omni-converter-dark.svg" width="420" alt="omni-converter">
     </picture>
   </a>
+  <p align="right">
+    <a href="https://omni-converter-web.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-1f6feb?style=flat" alt="Open live demo" /></a>
+  </p>
 </td>
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://tripnest-redesign.vercel.app/">
+  <a href="https://github.com/vaibhavtevatia7946/tripnest/blob/main/README.md">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-tripnest-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-tripnest-light.svg">
       <img src="assets/card-tripnest-dark.svg" width="420" alt="tripnest">
     </picture>
   </a>
+  <p align="right">
+    <a href="https://tripnest-redesign.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-1f6feb?style=flat" alt="Open live demo" /></a>
+  </p>
 </td>
 <td width="50%">
-  <a href="https://vaibhavtevatia7946.github.io/afterglow-streaming-ui/">
+  <a href="https://github.com/vaibhavtevatia7946/afterglow-streaming-ui/blob/main/README.md">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-afterglow-streaming-ui-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-afterglow-streaming-ui-light.svg">
       <img src="assets/card-afterglow-streaming-ui-dark.svg" width="420" alt="afterglow-streaming-ui">
     </picture>
   </a>
+  <p align="right">
+    <a href="https://vaibhavtevatia7946.github.io/afterglow-streaming-ui/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-1f6feb?style=flat" alt="Open live demo" /></a>
+  </p>
 </td>
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://studyra.vercel.app/">
+  <a href="https://github.com/vaibhavtevatia7946/studyra/blob/main/README.md">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-studyra-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-studyra-light.svg">
       <img src="assets/card-studyra-dark.svg" width="420" alt="studyra">
     </picture>
   </a>
+  <p align="right">
+    <a href="https://studyra.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-1f6feb?style=flat" alt="Open live demo" /></a>
+  </p>
 </td>
 <td width="50%">
-  <a href="https://orca-marine-intelligence-two.vercel.app/">
+  <a href="https://github.com/vaibhavtevatia7946/orca-marine-intelligence/blob/main/README.md">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-orca-marine-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-orca-marine-light.svg">
       <img src="assets/card-orca-marine-dark.svg" width="420" alt="orca-marine-intelligence">
     </picture>
   </a>
+  <p align="right">
+    <a href="https://orca-marine-intelligence-two.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-1f6feb?style=flat" alt="Open live demo" /></a>
+  </p>
 </td>
 </tr>
 </table>
