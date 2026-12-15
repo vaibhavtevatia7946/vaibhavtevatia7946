@@ -1,7 +1,4 @@
 
-<p align="center"><img src="./vaibhav-full-photo-dot-matrix.svg" width="300" alt="Vaibhav in amber dot-matrix pixel art" /></p>
-
-
 <h1 align="center">Hi, I'm Vaibhav Tevatia 👋</h1>
 
 <p align="center">
