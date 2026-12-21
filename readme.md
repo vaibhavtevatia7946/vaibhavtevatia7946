@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone.png" width="320" alt="Vaibhav Tevatia" />
+  <img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone.png" width="460" alt="Vaibhav Tevatia" />
 </p>
 
 <h1 align="center">Hi, I'm Vaibhav Tevatia 👋</h1>
