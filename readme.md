@@ -1,6 +1,6 @@
 
 <p align="center">
-  <picture>
+  <pictures>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone-light.png" />
     <img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone.png" width="300" alt="Vaibhav Tevatia" />
