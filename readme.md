@@ -1,9 +1,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-animated-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/portrait-animated-light.svg" />
-    <img src="assets/portrait-animated-dark.svg" width="340" alt="Vaibhav Tevatia" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone-light.png" />
+    <img src="https://raw.githubusercontent.com/vaibhavtevatia7946/vaibhavtevatia7946/main/assets/portrait-halftone.png" width="300" alt="Vaibhav Tevatia" />
   </picture>
 </p>
 
