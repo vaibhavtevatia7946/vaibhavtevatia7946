@@ -80,7 +80,7 @@ const vaibhavTevatia = {
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=vaibhavtevatia7946&theme=tokyonight&hide_border=true" alt="Streak stats" />
+<img src="./profile/streak.svg" alt="Streak stats" />
 </p>
 
 ---
