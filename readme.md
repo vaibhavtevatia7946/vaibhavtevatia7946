@@ -33,8 +33,8 @@
 const vaibhavTevatia = {
   title: "CSE Student | Aspiring Software Developer",
   stack: {
-    languages: ["C++", "C", "Python", "JavaScript", "Go"],
-    web: ["HTML", "CSS", "JavaScript"],
+    languages: ["C++", "C", "Python", "JavaScript", "TypeScript", "Go"],
+    web: ["HTML", "CSS", "JavaScript", "Node.js"],
     strengths: ["Data Structures & Algorithms", "Problem Solving"],
   },
   currentlyExploring: "Backend systems with Golang",
@@ -47,7 +47,7 @@ const vaibhavTevatia = {
 <h2 align="center"><code>~/</code> toolbox</h2>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,c,python,go,js,html,css,fastapi,git,github,vscode,vercel&perline=6" alt="Toolbox" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,go,ts,js,nodejs,html,css,fastapi,git,github,vscode,vercel&perline=7" alt="Toolbox" />
 </p>
 
 ---
