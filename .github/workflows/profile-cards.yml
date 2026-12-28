@@ -36,6 +36,7 @@ jobs:
               r'\1C+\2',
               svg,
           )
+          svg = svg.replace("Vaibhav Tevatia &#39;s", "Vaibhav Tevatia&#39;s")
           path.write_text(svg)
           PY
 

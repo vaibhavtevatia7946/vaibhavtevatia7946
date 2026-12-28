@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Vaibhav Tevatia &#39;s GitHub Stats, Rank: C+</title>
+        <title id="titleId">Vaibhav Tevatia&#39;s GitHub Stats, Rank: C+</title>
         <desc id="descId">Total Stars Earned: 19, Total Commits  (last year) : 530, Total PRs: 16, Total Issues: 4, Contributed to (last year): 1</desc>
         <style>
           .header {
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Vaibhav Tevatia &#39;s GitHub Stats</text>
+      >Vaibhav Tevatia&#39;s GitHub Stats</text>
     </g>
       </g>
     
